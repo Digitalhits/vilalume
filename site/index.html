@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Vilalume</title>
+<meta name="description" content="Uma ilha fofa para plantar, pescar, cozinhar, decorar a sua casa e fazer amigos. Grátis para Windows e Android.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#2c1860">
+<meta property="og:title" content="Vilalume"><meta property="og:description" content="Uma ilha fofa para plantar, pescar, cozinhar e fazer amigos."><meta property="og:image" content="img/partilha.jpg">
+<link rel="icon" href="img/icone.png"><link rel="stylesheet" href="estilo.css"></head><body>
+<nav id="menu"><a class="marca" href="#inicio"><img src="img/logo.png" alt="Vilalume, início"></a><a href="#jogo">A ilha</a><a href="#provador">Provador</a><a class="ouro" href="#loja"><img src="img/ico/luma.webp" alt="">Lumas</a><a class="ouro" href="#baixar"><img src="img/ico/seta.webp" alt="">Baixar</a><button id="conta" hidden></button></nav>
+
+<header class="hero" id="inicio"><div class="cenario" id="cenario" aria-hidden="true"></div>
+<div class="topo"><h1><img src="img/logo.png" alt="Vilalume"></h1>
+<p>Uma ilha feita para viver no seu ritmo</p>
+<div class="bts"><a class="b" href="/baixar/windows" data-baixar="windows"><img src="img/ico/windows.webp" alt=""><span>Baixar para Windows<small>Grátis, <span data-tam="windows">476 MB</span></small></span></a><a class="b verde" href="/baixar/android" data-baixar="android"><img src="img/ico/android.webp" alt=""><span>Baixar para Android<small><i>Versão de teste, </i><span data-tam="android">469 MB</span></small></span></a></div></div>
+<div class="ceu" id="ceu"><p>Agora na vila <b id="hora">--:--</b></p><div role="group" aria-label="Ver a vila em outra hora"><button data-ceu="dia" aria-label="Dia"><img src="img/ico/dia.webp" alt=""></button><button data-ceu="tarde" aria-label="Tarde"><img src="img/ico/tarde.webp" alt=""></button><button data-ceu="noite" aria-label="Noite"><img src="img/ico/noite.webp" alt=""></button></div></div></header>
+
+<main>
+<section class="varal" id="jogo"><div class="lans" aria-hidden="true"><img src="img/ico/lanterna1.webp" alt=""><img src="img/ico/lanterna3.webp" alt=""><img src="img/ico/lanterna0.webp" alt=""><img src="img/ico/lanterna2.webp" alt=""></div><h2 class="tit">Um dia na ilha</h2>
+<div class="corda"><svg viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14Q600 120 1200 14" fill="none" stroke="#fff3c4" stroke-width="5" vector-effect="non-scaling-stroke"/></svg>
+<div class="fotos" id="fotos" tabindex="0" aria-label="Fotos do jogo"></div>
+<button class="seta" id="antes" aria-label="Foto anterior"><img src="img/ico/seta.webp" alt=""></button><button class="seta" id="depois" aria-label="Próxima foto"><img src="img/ico/seta.webp" alt=""></button></div>
+<div class="luzes" id="luzes"></div></section>
+
+<section class="provador" id="provador"><h2 class="tit">Do seu jeito</h2>
+<div class="palco"><div class="lado" id="esq"></div><canvas id="boneca" width="630" height="720" tabindex="0" role="img" aria-label="Personagem do jogo, gire com as setas"></canvas><div class="lado" id="dir"></div></div>
+<div class="estante"><div class="looks" id="looks"></div><p>Arraste para girar. As cores você também escolhe no jogo.</p></div></section>
+
+<section class="amigos"><div class="in"><h2 class="tit">Seus amigos na mesma vila</h2>
+<p>Quem joga no PC e quem joga no Android se encontra no mesmo lugar. Crie a sua conta ao abrir o jogo, só com usuário e senha.</p>
+<p>A sua casa, as moedas e as missões ficam salvas na conta e voltam em outro aparelho.</p></div></section>
+
+<section class="band loja" id="loja"><div class="in"><h2 class="tit">Passes e Lumas</h2>
+<p>As Lumas compram só enfeites. Não há sorteio e nada dá vantagem no jogo.</p>
+<p id="aviso" role="status"></p>
+<div class="minha" id="minha" hidden></div>
+<div class="passes" id="passes"></div>
+<h3>Só Lumas</h3><div class="pacotes" id="pacotes"></div>
+<h3>O que as Lumas compram</h3><p>Escolha e vista as peças dentro do jogo.</p><div class="pecas" id="pecas"></div></div></section>
+
+<section class="band baixar" id="baixar"><div class="in"><h2 class="tit">Baixe o Vilalume</h2><p style="margin-top:12px">É grátis, está em português e continua em desenvolvimento. Você pode encontrar defeitos.</p>
+<div class="dl"><section><img class="bicho" src="img/noite-5.webp" alt=""><header><img src="img/ico/windows.webp" alt=""><h3>Windows</h3></header><p>Windows 10 ou 11 de 64 bits. Ocupa cerca de 800 MB depois de extrair.</p><ol><li>Baixe e extraia tudo em uma pasta.</li><li>Abra a pasta e dê dois cliques em <b>Vilalume.exe</b>.</li><li>Se aparecer um aviso azul do Windows, clique em <b>Mais informações</b> e em <b>Executar assim mesmo</b>.</li></ol><a class="b" href="/baixar/windows" data-baixar="windows">Baixar para Windows<small><span data-tam="windows">476 MB</span>, versão <span data-ver>0.1.5</span></small></a></section>
+<section><img class="bicho" src="img/noite-7.webp" alt=""><header><img src="img/ico/android.webp" alt=""><h3>Android</h3></header><p>Versão de teste para celular e tablet, na mesma vila de quem joga no PC.</p><ol><li>Baixe o arquivo no próprio aparelho.</li><li>Abra o arquivo. O Android pode pedir para você permitir a instalação.</li><li>Crie a sua conta ou entre com a que já usa no PC.</li></ol><a class="b verde" href="/baixar/android" data-baixar="android">Baixar para Android<small><span data-tam="android">469 MB</span>, versão <span data-ver>0.1.5</span></small></a></section></div>
+<p class="nota">A internet é necessária para criar a conta e jogar com amigos. A primeira entrada pode levar cerca de 1 minuto.</p></div></section>
+</main>
+<footer class="band" style="padding-block:40px"><div class="in"><img src="img/logo.png" alt="Vilalume"><div><p>Feito com Godot Engine. A lista completa de créditos e licenças fica dentro do jogo, em Configurações, no botão Créditos.</p><p>Arte, sons, textos e código foram feitos com ajuda de inteligência artificial.</p></div></div></footer>
+<dialog id="janela" aria-labelledby="titulo"></dialog>
+<script src="config.js"></script><script src="site.js"></script><script src="loja.js"></script></body></html>
